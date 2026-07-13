@@ -1,0 +1,39 @@
+# ==========================================================
+# 1. ABAIKAN SEMUA FOLDER UTAMA UNITY KECUALI YANG DIWAJIBKAN
+# ==========================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Build]/
+/[Builds]/
+/[Logs]/
+/[UserSettings]/
+*.csproj
+*.sln
+
+# ==========================================================
+# 2. STRATEGI LOCK-DOWN FOLDER ASSETS (Hanya Ambil yang Penting)
+# ==========================================================
+
+# Abaikan SEMUA yang ada di dalam folder Assets terlebih dahulu
+/Assets/*
+
+# Berikan PENGECUALIAN (Tanda !) untuk folder yang MAU kamu push:
+!/Assets/Scripts/
+!/Assets/Scenes/
+!/Assets/Prefabs/
+
+# Jika kamu punya folder penting lain (misal: Fonts atau Animations), 
+# cukup tambahkan baris baru di bawah ini dengan format yang sama:
+# !/Assets/NamaFolderKamu/
+
+# ==========================================================
+# 3. ATURAN FILE .META (Penting agar Unity tidak error)
+# ==========================================================
+# Abaikan semua file .meta di seluruh proyek terlebih dahulu
+*.meta
+
+# Izinkan file .meta HANYA untuk folder-folder yang kita pilih di atas
+!/Assets/Scripts/**/*.meta
+!/Assets/Scenes/**/*.meta
+!/Assets/Prefabs/**/*.meta
